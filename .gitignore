@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+results/
+rezultati_canny/
+
+.DS_Store
+Thumbs.db
+
